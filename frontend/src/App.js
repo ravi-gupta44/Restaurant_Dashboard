@@ -39,7 +39,7 @@ function App() {
         </main>
 
         <footer className="footer">
-          <p>© 2026 Restaurant Admin Dashboard - Eatoes Intern Assessment</p>
+          <p> 2026 Restaurant Admin Dashboard - Eatoes Intern Assessment</p>
         </footer>
       </div>
     </Router>
